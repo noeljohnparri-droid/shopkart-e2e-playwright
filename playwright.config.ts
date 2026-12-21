@@ -24,6 +24,7 @@ export default defineConfig({
 
   use: {
     baseURL: env.baseUrl,
+    channel: process.env.BROWSER_CHANNEL || undefined,
     testIdAttribute: 'data-testid',
     trace: isCI ? 'on-first-retry' : 'retain-on-failure',
     screenshot: 'only-on-failure',
