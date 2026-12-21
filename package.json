@@ -1,0 +1,25 @@
+{
+  "name": "shopkart-e2e-playwright",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Playwright + TypeScript end-to-end, API and DB tests for the ShopKart Support Console",
+  "scripts": {
+    "test": "playwright test",
+    "test:smoke": "playwright test --grep @smoke",
+    "test:regression": "playwright test --grep @regression",
+    "test:ui": "playwright test --project=chromium",
+    "test:api": "playwright test --project=api",
+    "test:headed": "playwright test --project=chromium --headed",
+    "test:debug": "playwright test --project=chromium --debug",
+    "report": "playwright show-report",
+    "typecheck": "tsc --noEmit"
+  },
+  "engines": {
+    "node": ">=22.13.0"
+  },
+  "devDependencies": {
+    "@playwright/test": "1.66.1",
+    "@types/node": "^22.20.8",
+    "typescript": "^5.9.3"
+  }
+}
